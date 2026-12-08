@@ -1059,3 +1059,26 @@ html[data-theme="dark"] .site-tile-img,
 html[data-theme="dark"] .site-card-image img {
   filter: brightness(0.9);
 }
+
+/* ---------- News pictures ---------- */
+.site-news-image {
+  grid-column: 2;
+  display: block;
+  max-width: 26rem;
+  margin-top: 0.4rem;
+}
+.site-news-compact .site-news-image {
+  grid-column: auto;
+}
+.site-news-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--site-line);
+  border-radius: 6px;
+}
+@media (max-width: 820px) {
+  .site-news-image {
+    grid-column: auto;
+  }
+}
