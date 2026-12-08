@@ -7,16 +7,22 @@
 #     link: https://...         # optional; turns the entry into a link
 #     link_label: Read the paper # optional label for the link
 #     featured: true            # optional; featured entries are preferred on the home page
+#     image: /assets/img/news/file.jpg  # optional picture (put it in assets/img/news/)
+#     image_alt: What the picture shows, for screen readers
 #
 # Only add facts you can point to. Dates are shown exactly as precisely as `precision` says.
 
-- date: 2026-12-01
-  precision: month
+- date: 2026-11-20
+  precision: day
   type: milestone
   text: >-
     Completed the Pre-Submission Seminar (Final Review), the final milestone of my PhD in Civil Engineering at Monash University
     Malaysia, on explainable and reliable GeoAI for flood susceptibility and urban exposure.
   featured: true
+  image: /assets/img/news/2026-11-phd-final-milestone.jpg
+  image_alt: >-
+    Email from the Monash Graduate Research Office confirming satisfactory completion of the Pre-Submission Seminar
+    / Final Review Milestone.
 
 - date: 2026-10-01
   precision: month
