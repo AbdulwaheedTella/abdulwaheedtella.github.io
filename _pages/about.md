@@ -25,7 +25,7 @@ description: Background of Abdulwaheed Tella, a GeoAI researcher and PhD candida
 
   </div>
   <aside class="site-aside" aria-label="At a glance">
-    <img src="{{ p.photo | relative_url }}" alt="{{ p.photo_alt }}" width="322" height="279" loading="lazy">
+    <img src="{{ p.photo | relative_url | bust_file_cache }}" alt="{{ p.photo_alt }}" width="900" height="780" loading="lazy">
     <h2 class="site-h3">At a glance</h2>
     <ul class="site-plain-list">
       {% for r in p.current_roles %}<li>{{ r }}</li>{% endfor %}
