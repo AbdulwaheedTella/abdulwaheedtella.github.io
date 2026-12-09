@@ -39,7 +39,7 @@ description: Abdulwaheed Tella is a GeoAI researcher (PhD candidate, Monash Univ
 {% assign so = site.data.socials %}
 
 <section class="site-profile" aria-labelledby="hero-h">
-  <img class="site-profile-photo" src="{{ p.photo | relative_url }}" alt="{{ p.photo_alt }}" width="322" height="279" fetchpriority="high">
+  <img class="site-profile-photo" src="{{ p.photo | relative_url | bust_file_cache }}" alt="{{ p.photo_alt }}" width="900" height="780" fetchpriority="high">
   <div class="site-profile-text">
     <h1 id="hero-h" class="site-profile-name">{{ p.name }}<span class="site-postnominals">{{ p.post_nominals }}</span></h1>
     <ul class="site-profile-lines">
